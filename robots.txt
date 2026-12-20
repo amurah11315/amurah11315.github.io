@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://amurah11315.github.io/sitemap.xml
